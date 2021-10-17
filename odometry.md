@@ -11,7 +11,7 @@ Integrates GPS, IMU, and raw encoder data into a combined odom message and trans
 - `pose`: The standard pose topic. *TODO edit this to explain what pose and odom are*
 - `odom`: The standard odom topic.
 
-####  Subscribes
+###  Subscribes
 - `navsat`: The GPS data.
 - `imu`: IMU data. *TODO find what node sends this data*
 - Encoderdata? This node clearly intends to subscribe to encoder counts but it never actually does it. Not sure if this is a bug or an oversight by me TODO.
