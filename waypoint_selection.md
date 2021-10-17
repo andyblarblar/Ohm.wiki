@@ -8,9 +8,7 @@ Node that reads static gps waypoint coordinates from a file in the data/targets 
 
 ## Service
 
-Service uses type `ohm_igvc_srvs::waypoint`.
-
-The waypoint service responds with the waypoint at the index `ID`, which is simply the (n-1)th coordinate in the nativation_file. The service will safely fail if the ID is OOB.
+- `waypoint`: The waypoint service responds with the waypoint at the index `ID`, which is simply the (n-1)th coordinate in the nativation_file. The service will safely fail if the ID is OOB.
 
 ## Potential improvements
 
