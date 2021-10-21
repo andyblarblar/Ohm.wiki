@@ -1,3 +1,5 @@
+![ISC logo](https://github.com/iscumd/Ohm/blob/fad08757dee6e03ad4647fd4bfc0772c263f8b90/wiki-resources/ISC_Logo_black_resized.png)
+
 Welcome to the Ohm wiki!
 
 WIP for addition to the main repo
