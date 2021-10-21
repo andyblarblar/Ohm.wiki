@@ -8,7 +8,7 @@ We should give an overview of ohm and the ivgc, including things like all the ha
 
 # Unimplimented features
 
-- There is currently no connection to the encoders. `odometry` contains logic for integrating encoder data into the odom frames, but does not actually listen to an encoder topic. We need to either create a node to publish the encoder data from some electronic connection, or find if the robotq node is already collecting encoder data.
+- There is currently no connection to the encoders. `odometry` contains logic for integrating encoder data into the odom frames, but does not actually listen to an encoder topic. We need to either create a node to publish the encoder data from some electronic connection, or find if the robotq node is already collecting encoder data. It looks like the robotq is assumed to be, as we remap one of it's topic, yet that node doesn't seem to publish any encoder topics.
 
 - The vn300 contains our IMU, but this IMU is not currently used. This is because we wrote our own drivers for the vn300, so we must manually parse the imu data from each vn300 frame. Like the encoder, already have the odom integration done, we just need to publish the IMU data on `ohm/imu`,
 
