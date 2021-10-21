@@ -3,7 +3,7 @@
 
 ## Summary
 
-Integrates GPS, IMU, and raw encoder data into a combined odom message and transform broadcast. This node is the final integration point for all nav data except for SLAM.
+Integrates GPS, IMU, and raw encoder data into a combined odom message and transform broadcast. This node is the final integration point for all nav data except for SLAM. Currently, we only use GPS, so our odom is quite poor. 
 
 ## Topics 
 
@@ -43,6 +43,8 @@ Integrates GPS, IMU, and raw encoder data into a combined odom message and trans
 - was [this](https://github.com/iscumd/Ohm/blob/fad08757dee6e03ad4647fd4bfc0772c263f8b90/helper_nodes/src/odometry.cpp#L115) fixed? Lol
 
 - Sub to encoder topics when we add the encoder.
+
+- Implement vn300 IMU decoding in that node to allow for IMU data to be used here.
 
 - we really need to test the encoder and IMU code as it has litterally never been run before.
 
