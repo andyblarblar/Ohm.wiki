@@ -8,13 +8,13 @@ Integrates GPS, IMU, and raw encoder data into a combined odom message and trans
 ## Topics 
 
 ### Publishes
-- `pose`: The standard pose topic. *TODO edit this to explain what pose and odom are*
-- `odom`: The standard odom topic.
+- `pose`: The standard pose topic. This is our position on the map.
+- `odom`: The standard odom topic. Acceleration, velocity, trends ect.
 
 ###  Subscribes
-- `navsat`: The GPS data.
-- `imu`: IMU data. *TODO find what node sends this data*
-- Encoderdata? This node clearly intends to subscribe to encoder counts but it never actually does it. Not sure if this is a bug or an oversight by me TODO.
+- `navsat`: The GPS data. Currently working, and the only thing determining our position.
+- `imu`: IMU data. Currently nothing publishes this topic, but the vn300 can in the future.
+- Encoder data: The encoder data handling functions are written, but no encoder topic is currenty defined. Whenever we add an encoder topic through another node, we can subscribe to it in this one.
 
 ## Services
 - `coordinate_convert`: Converts `ohm_igvc_msgs/Target` GPS data long lat and heading to `geometry_msgs/Pose` x, y, orientation. 
@@ -42,9 +42,9 @@ Integrates GPS, IMU, and raw encoder data into a combined odom message and trans
 
 - was [this](https://github.com/iscumd/Ohm/blob/fad08757dee6e03ad4647fd4bfc0772c263f8b90/helper_nodes/src/odometry.cpp#L115) fixed? Lol
 
-- this [member feild 'encoder_sub'](https://github.com/iscumd/Ohm/blob/fad08757dee6e03ad4647fd4bfc0772c263f8b90/helper_nodes/src/odometry.cpp#L41) is entirely unused. We should remove it.
+- Sub to encoder topics when we add the encoder.
 
-- this [function](https://github.com/iscumd/Ohm/blob/fad08757dee6e03ad4647fd4bfc0772c263f8b90/helper_nodes/src/odometry.cpp#L135) is also unused. Perhaps im missing something as the two appear related. 
+- we really need to test the encoder and IMU code as it has litterally never been run before.
 
 # Launch 
 
