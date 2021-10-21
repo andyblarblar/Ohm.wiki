@@ -3,7 +3,7 @@
 
 ## Summary
 
-This node appers to be unused, and possible replaced by odometry. 
+This node is dead code, and should be removed once we confirm it has no uses.
 
 ## Topics
 
