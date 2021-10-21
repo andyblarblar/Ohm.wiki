@@ -2,6 +2,8 @@ Welcome to the Ohm wiki!
 
 WIP for addition to the main repo
 
+To find a page that needs edits, clarifications, or removal, search for "TODO" in this wiki.
+
 # TODO Overview
 
 We should give an overview of ohm and the ivgc, including things like all the hardware we interface with in the repo.
