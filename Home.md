@@ -1,2 +1,15 @@
 Welcome to the Ohm wiki!
+
 WIP for addition to the main repo
+
+# TODO Overview
+
+We should give an overview of ohm and the ivgc, including things like all the hardware we interface with in the repo.
+
+# Unimplimented features
+
+- There is currently no connection to the encoders. `odometry` contains logic for integrating encoder data into the odom frames, but does not actually listen to an encoder topic. We need to either create a node to publish the encoder data from some electronic connection, or find if the robotq node is already collecting encoder data.
+
+- The vn300 contains our IMU, but this IMU is not currently used. This is because we wrote our own drivers for the vn300, so we must manually parse the imu data from each vn300 frame. Like the encoder, already have the odom integration done, we just need to publish the IMU data on `ohm/imu`,
+
+- There is currently no Gazebo support. This is being actively worked on.
