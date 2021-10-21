@@ -13,3 +13,7 @@ We should give an overview of ohm and the ivgc, including things like all the ha
 - The vn300 contains our IMU, but this IMU is not currently used. This is because we wrote our own drivers for the vn300, so we must manually parse the imu data from each vn300 frame. Like the encoder, already have the odom integration done, we just need to publish the IMU data on `ohm/imu`,
 
 - There is currently no Gazebo support. This is being actively worked on.
+
+# TODO contribution guidelines
+
+Go over the format of each wiki page here to keep documentation consistent and clean
