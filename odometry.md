@@ -42,7 +42,7 @@ Integrates GPS, IMU, and raw encoder data into a combined odom message and trans
 
 - was [this](https://github.com/iscumd/Ohm/blob/fad08757dee6e03ad4647fd4bfc0772c263f8b90/helper_nodes/src/odometry.cpp#L115) fixed? Lol
 
-- Sub to encoder topics when we add the encoder. It looks like we assume robotq publishes such a topic, as we remap it in `simple_robot.launch`, yet robotq does not publish such a topic.
+- Sub to encoder topics. The mdc repo does publish these, the hdc does not. We should add these to the hdc if we can to just use that repo as it is getting develupment attention for yeti.
 
 - Implement vn300 IMU decoding in that node to allow for IMU data to be used here.
 
